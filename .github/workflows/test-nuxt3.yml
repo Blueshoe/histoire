@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@master
 
       - name: Install node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v4.4.0
         with:
           node-version: 22
 
@@ -61,7 +61,7 @@ jobs:
         working-directory: ${{env.dir}}
         run: pnpm run ci
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4.6.2
         if: failure()
         with:
           name: cypress-screenshots
